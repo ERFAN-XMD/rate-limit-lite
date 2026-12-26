@@ -1,0 +1,23 @@
+{
+  "name": "rate-limit-lite",
+  "version": "1.0.0",
+  "description": "Tiny in-memory rate limiter for APIs, bots, and login endpoints.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "rate-limit",
+    "api",
+    "security",
+    "nodejs",
+    "express"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
